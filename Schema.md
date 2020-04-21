@@ -31,7 +31,7 @@
 |  Column name  | Data type     | Details |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key|
-| `title`     | string     | not null, indexed, unique  |
+| `title`     | string     | not null, indexed|
 | `user_id` | integer     |    not null, indexed, foreign_key |
 | `album_id` | integer     |    not null, indexed, foreign_key|
 | `created_at` | datetime     |    not null |
