@@ -1,5 +1,39 @@
 ``` {
   entities: {
+    users: {
+      5: {
+        id: 5,
+        username: "starving_artist",
+        pictures: [1, 4, 5],
+        albums: [1, 2]        
+      },
+      9: {
+        id: 9,
+        username: "mister_photo",
+        picturesId: [2],
+        albums: [1, 2, 3] 
+      }
+    },
+    albums: {
+      1: {
+        id: 1,
+        imageUrl: /assets/photo1.svg,
+        userId: 5,
+        albumId: 2
+      },
+      2: {
+        id: 2,
+        imageUrl: /assets/photo2.svg,
+        userId: 9,
+        albumId: 3
+      },
+      3: {
+        id: 3,
+        imageUrl: /assets/photo1.svg,
+        userId: 11,
+        albumId: 1
+      }
+    }
     photos: {
       1: {
         id: 1,
@@ -20,20 +54,21 @@
         albumId: 1
       }
     },
-    users: {
-      5: {
-        id: 5,
-        username: "starving_artist",
-        pictures: [1, 4, 5],
-        albums: [1, 2]        
+    tags: {
+      1: {
+        imageIds: [1, 3, 4]
+        body: "nature pictures"
       },
-      9: {
-        id: 9,
-        username: "mister_photo",
-        picturesId: [2],
-        albums: [1, 2, 3] 
+      2: {
+        imageIds: [2, 5, 6]
+        body: "city skyline"
+      },
+      3: {
+        imageIds: [1, 4, 7]
+        body: "tree"
       }
     },
+ 
     comments: {
       5: {
         photoId: 3,
