@@ -6,7 +6,7 @@ Welcome to the Twinkle wiki!
 
 - [MVP list]
 - [Schema](https://github.com/Iulia-H/Twinkle/wiki/Schema)
-- [Sample state]
+- [Sample state](https://github.com/Iulia-H/Twinkle/wiki/Sample-State)
 - [Backend routes]
 - [Frontend routes]
 
