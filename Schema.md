@@ -60,14 +60,13 @@
 | `id`      | integer | not null, primary key|
 | `body` | string    |    not null|
 | `author_id` | integer     |    not null, indexed, foreign_key |
-| `commented_id`     | integer     | not null, indexed, foreign_key  |
-| `commented_type`     | string    | not null, indexed|
+| `photo_id`     | integer     | not null, indexed, foreign_key  |
 | `created_at` | datetime     |    not null |
 | `updates_at` | datetime     |    not null |
 
 - index on `author_id`
-- index on `commented_id`
-- index on pair `commented_type, commented_id`
+- index on `photo_id`
+
 
 
 
