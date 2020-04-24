@@ -8,6 +8,6 @@ Welcome to the Twinkle wiki!
 - [Schema](https://github.com/Iulia-H/Twinkle/wiki/Schema)
 - [Sample state](https://github.com/Iulia-H/Twinkle/wiki/Sample-State)
 - [Backend routes](https://github.com/Iulia-H/Twinkle/wiki/Backend-routes)
-- [Frontend routes]
+- [Frontend routes](https://github.com/Iulia-H/Twinkle/wiki/Frontend-Routes)
 
 
