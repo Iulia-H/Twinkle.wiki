@@ -11,20 +11,20 @@
 
 ## `albums`
 - `GET /api/user/albums`
-- `GET /api/album`
-- `POST /api/album`
+- `GET /api/user/albums/:id`
+- `POST /api/user/albums`
 
 ## `photos`
 - `GET /api/photos`
-- `GET /api/photo/:id`
-- `POST /api/photo`
+- `GET /api/photos/:id`
+- `POST /api/photos`
 
 ## `comments`
 - `GET /api/photo/comments`
-- `POST /api/comment`
-- `DELETE /api/user/comment`
+- `POST /api/photo/comments`
+- `DELETE /api/photo/comments/:id`
 
 ## `tags`
-- `POST /api/photo/tag`
+- `POST /api/photos/tag`
 - `DELETE /api/photo/tag`
 
