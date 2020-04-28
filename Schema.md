@@ -13,6 +13,7 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- one user will have many: `albums` , `photos`, `comments`
 
 
 # `albums`
@@ -25,6 +26,9 @@
 | `updates_at` | datetime     |    not null |
 
 - index on `user_id`
+- `user_id` will reference the users table
+- an `album` will belong to one `user`
+- an `album` will have many `photos`
 
 # `photos` 
 
@@ -39,6 +43,10 @@
 
 - index on `user_id`
 - index on `album_id`
+- `user_id` will reference the `users` table
+- `album_id` will reference the `albums` table
+- a `photo` has to belong to a `user` but can optionally belong to an `album`
+- a `photo` can optionally have `tags` or `comments`
 
 # `tags` 
 
@@ -51,7 +59,8 @@
 | `updates_at` | datetime     |    not null |
 
 - index on `photo_id`
-
+- `photo_id` will reference the `photos` table
+- a `tag` will belong to many photos and will have many `photos` associated with it
 
 # `comments` 
 
@@ -66,6 +75,9 @@
 
 - index on `author_id`
 - index on `photo_id`
+- `author_id` will reference the `users` table
+- `photo_id` will reference the `photos` table
+- a `comment` has to belong to a `user` and a `photo`
 
 
 
