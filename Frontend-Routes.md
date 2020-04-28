@@ -19,7 +19,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 - `/users/:userId`
    * Profile
 
-- `/users/albums`
+- `/users/:userId/albums`
    * Albums of one user
 
 - `/picture/new`
@@ -31,5 +31,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 - `/picture/:id/edit`
    * Edit picture form
 
-- `/album/pictures`
+- `/album/:albumId/pictures`
    * Pictures from one album
