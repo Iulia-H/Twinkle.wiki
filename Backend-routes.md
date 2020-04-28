@@ -10,8 +10,8 @@
 - `DELETE /api/session` to log out a user
 
 ## `albums`
-- `GET /api/user/albums` get all the albums a user has
-- `GET /api/user/albums/:id` get one specific album 
+- `GET /api/users/:user_id/albums` get all the albums a user has
+- `GET /api/users/:user_id/albums/:id` get one specific album 
 - `POST /api/albums` create a new album
 - `PATCH /api/albums/:id` update an existing album
 
@@ -21,11 +21,11 @@
 - `POST /api/photos` post a photo
 
 ## `comments`
-- `GET /api/comments` load all the comments for a photo
+- `GET /api/photos/:photo_id/comments` load all the comments for a photo
 - `POST /api/comments` post a comment on a photo's show page
-- `DELETE /api/photo/comments/:id` delete a comment
+- `DELETE /api/comments/:id` delete a comment
 
 ## `tags`
-- `POST /api/photos/tag` create a tag for a photo
-- `DELETE /api/photo/tag` delete a tag 
+- `POST /api/tags` create a tag for a photo
+- `DELETE /api/tags/:id` delete a tag 
 
