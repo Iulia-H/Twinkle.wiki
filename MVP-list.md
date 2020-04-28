@@ -15,13 +15,13 @@ Twinkle is a Flikr clone, which is a website that allows users to share pictures
 # 5. Albums (1 day)
 - All users can access a user's album
 - Only logged in users can create an album
-- Only the album's owner can delete it or modify it by uploading photos.
+- Only the album's owner can delete it or modify it by uploading photos
 # 6. Comments (2 days)
 - Everyone can see all the comments on a photo
 - Only signed in users can comment
 - A user can create a comment
-- Only a comment's creator can update and delete it.
-- All comments by one user should be deleted if a user deletes their account.
+- Only a comment's creator can update and delete it
+- All comments by one user should be deleted if a user deletes their account
 # 7. Tags (2 days)
 - Only signed in users can use tags
 - Tags can only be applied to the photos a user has uploaded
