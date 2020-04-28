@@ -12,7 +12,8 @@
 ## `albums`
 - `GET /api/user/albums` get all the albums a user has
 - `GET /api/user/albums/:id` get one specific album 
-- `POST /api/user/albums` create a new album
+- `POST /api/albums` create a new album
+- `PATCH /api/albums/:id` update an existing album
 
 ## `photos`
 - `GET /api/photos` get all the photos
@@ -20,8 +21,8 @@
 - `POST /api/photos` post a photo
 
 ## `comments`
-- `GET /api/photo/comments` load all the comments for a photo
-- `POST /api/photo/comments` post a comment on a photo's show page
+- `GET /api/comments` load all the comments for a photo
+- `POST /api/comments` post a comment on a photo's show page
 - `DELETE /api/photo/comments/:id` delete a comment
 
 ## `tags`
